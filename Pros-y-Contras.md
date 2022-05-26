@@ -20,3 +20,20 @@
 | Funciona para web y para movil             |  No existe documentación clara                                                   |
 | La forma de escribir los escenarios es entendible para personas no tecnicas |  no se puede estructurar en set de pruebas      |
 | Sus escenarios son reutilizables           |  Es poco amigable con el usuario                                                 |
+
+## Mockaroo
+|Pros|Contras|
+|----|--------|
+|Se puede generar un archivo de gran variedad de tipos (JSON, CSV, SQL, XML, etc.) |La configuracion a veces lleva mas tiempo de lo normal|
+|Se puede generar varios tipos de representacion de datos|Tiene varios tipos de representacion de datos pero no son suficientes|
+|Se puede crear un api que permita generar datos aleatorios con solo un llamado|Se debe crear una cuenta para poder generar un API de generacion de datos|
+|Se pueden tener varios esquemas de datos||
+|Se puede tener una cantidad X de datos||
+
+## Faker JS
+|Pros|Contras|
+|----|--------|
+|Es muy facil de manejar|Tiene gran variedad de datos pero no son suficientes.|
+|Solo se debe importar un paquete ||
+|Para generar un valor aleatorio solo se debe llamar a la funcion y elegir un tipo||
+|Permite generar muchos tipos de valores||
