@@ -1,4 +1,4 @@
-### Pros y contras de apis de pruebas  Cypres y Kraken
+### Pros y contras Pruebas de extremo a extremo  (Cypres y Kraken)
 [Home](https://github.com/jsanchezl12/2022_MISOPruebasAuto/wiki)
 
 ## Cypress
