@@ -63,10 +63,10 @@
 ### Monkeys
 |Pros|Contras|
 |----|--------|
-|                   |                          |
-|                   |                          |
-|                   |                          |
-|                   |                          |
+| Fácil en su instalación, es muy intuitiva. | Necesita de Cypress para su ejecución |
+| La implementacion de scripts se ajusta a la herramienta cypress   | Es un poco complicado entender la lógica de implementación del código|
+| Los archivos de configuración establecen parámetros necesarios para la ejecución de una prueba.|                          |
+| Existe extensa documentación basada en cypress|                          |
 |                   |                          |
 
 ### Rippers
