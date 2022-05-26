@@ -65,9 +65,9 @@
 |----|--------|
 | Fácil en su instalación, es muy intuitiva. | Necesita de Cypress para su ejecución |
 | La implementacion de scripts se ajusta a la herramienta cypress   | Es un poco complicado entender la lógica de implementación del código|
-| Los archivos de configuración establecen parámetros necesarios para la ejecución de una prueba.| No existe mejoramiento o evolución de aprendizaje cuan do el "monkey" al repetirse la ejecución de pruebas                          |
-| Existe extensa documentación basada en cypress|                          |
-|                   |                          |
+| Los archivos de configuración establecen parámetros necesarios para la ejecución de una prueba.| No existe mejoramiento o evolución de aprendizaje cuando se ejecuta el "monkey" en varias pruebas.|
+| Existe extensa documentación basada en cypress| Algunas pruebas fallan debido a la aleatoriedad de las pruebas|
+| Inclusión y uso de selectores permite reducir el porcentaje de error y realizar una prueba con mayor interacción.  |  Los resultados de las pruebas se ven en consola|
 
 ### Rippers
 |Pros|Contras|
