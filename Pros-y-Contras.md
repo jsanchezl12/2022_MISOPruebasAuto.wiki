@@ -72,7 +72,7 @@
 ### Rippers
 |Pros|Contras|
 |----|--------|
-|                   |                   |
-|                   |                   |
-|                   |                   |
-|                   |                   |
+| Fácil en su instalación| Solo se puede configurar para un lenguaje en específico                  |
+| Entrega un arbol binario de pruebas |  Toma bastante tiempo en correr las pruebas no handless|
+| No necesita de muchas librerías en node ni depende de una herramienta externa |  El reporte de de resultados no es muy diciente ni se generan gráficos amigables                |
+| Se puede probar en diferentes navegadores de exploración| Genera screenshot sin un formato visible |
